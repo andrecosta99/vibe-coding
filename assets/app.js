@@ -129,7 +129,7 @@ function renderFooter(basePath) {
       </div>
       <div class="author-socials">
         <a href="https://www.youtube.com/@superhumano-ai" target="_blank" rel="noopener">&#9654; YouTube</a>
-        <a href="https://www.instagram.com/andrefcosta.digital/" target="_blank" rel="noopener">&#128247; Instagram</a>
+        <a href="https://www.instagram.com/andrebacelocosta/" target="_blank" rel="noopener">&#128247; Instagram</a>
         <a href="https://www.linkedin.com/in/andrecosta/" target="_blank" rel="noopener">&#128188; LinkedIn</a>
         <a href="https://andrefcosta.com" target="_blank" rel="noopener">&#127760; Website</a>
       </div>
