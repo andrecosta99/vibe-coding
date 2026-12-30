@@ -110,7 +110,7 @@ function renderFooter(basePath) {
   footer.setAttribute('role', 'contentinfo');
   footer.innerHTML = `
     <div class="site-footer__inner">
-      <p>Desenvolvido por <a href="https://superhumano.ai" target="_blank" rel="noopener">SuperHumano AI</a> e <a href="https://andrefcosta.com" target="_blank" rel="noopener">André F. Costa</a></p>
+      <p>Desenvolvido por <a href="https://superhumano.ai" target="_blank" rel="noopener">SuperHumano AI</a> e <a href="https://www.andrebacelocosta.com" target="_blank" rel="noopener">André Bacêlo e Costa</a></p>
     </div>`;
   document.body.appendChild(footer);
 
@@ -121,17 +121,17 @@ function renderFooter(basePath) {
   overlay.innerHTML = `
     <div class="author-modal" role="dialog" aria-label="Sobre o autor">
       <button class="author-modal__close" id="close-author-modal" aria-label="Fechar">&times;</button>
-      <img src="${bp}assets/img/andrefcosta.png" alt="André F. Costa" class="author-photo" onerror="this.style.display='none'">
-      <h2>André F. Costa</h2>
+      <img src="${bp}assets/img/andrebacelocosta.png" alt="André Bacêlo e Costa" class="author-photo" onerror="this.style.display='none'">
+      <h2>André Bacêlo e Costa</h2>
       <p class="author-subtitle">Professor Universitário &bull; Produto Digital &bull; IA</p>
       <div class="author-bio">
-        <p>André F. Costa é Professor Universitário nas áreas de Produto Digital e Tecnologias Web, tendo formado centenas de alunos entre Portugal e Brasil ao longo da última década. Trabalha na interseção entre design, tecnologia e Inteligência Artificial, com foco na criação e desenvolvimento de produtos digitais e startups tecnológicas.</p>
+        <p>André Bacêlo e Costa é Professor Universitário nas áreas de Produto Digital e Tecnologias Web, tendo formado centenas de alunos entre Portugal e Brasil ao longo da última década. Trabalha na interseção entre design, tecnologia e Inteligência Artificial, com foco na criação e desenvolvimento de produtos digitais e startups tecnológicas.</p>
       </div>
       <div class="author-socials">
         <a href="https://www.youtube.com/@superhumano-ai" target="_blank" rel="noopener">&#9654; YouTube</a>
         <a href="https://www.instagram.com/andrebacelocosta/" target="_blank" rel="noopener">&#128247; Instagram</a>
         <a href="https://www.linkedin.com/in/andrecosta/" target="_blank" rel="noopener">&#128188; LinkedIn</a>
-        <a href="https://andrefcosta.com" target="_blank" rel="noopener">&#127760; Website</a>
+        <a href="https://www.andrebacelocosta.com" target="_blank" rel="noopener">&#127760; Website</a>
       </div>
     </div>`;
   document.body.appendChild(overlay);

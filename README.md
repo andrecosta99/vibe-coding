@@ -37,4 +37,4 @@ Pronto, a plataforma abre no browser.
 
 ## Autor
 
-Desenvolvido por [SuperHumano AI](https://superhumano.ai) e [Andre F. Costa](https://andrefcosta.com)
+Desenvolvido por [SuperHumano AI](https://superhumano.ai) e [André Bacêlo e Costa](https://www.andrebacelocosta.com)
